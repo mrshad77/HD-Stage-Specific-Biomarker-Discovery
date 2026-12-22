@@ -1,0 +1,2 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","RichFactor","FoldEnrichment","zScore","pvalue","p.adjust","qvalue","geneID","Count"
+"Metabolism","Glycan biosynthesis and metabolism","hsa00514","Other types of O-glycan biosynthesis","9/379","49/9375",0.183673469387755,4.54337407786334,5.10416487267254,0.000128156546513229,0.0394722163260747,0.0361536362795216,"63917/56913/114805/2590/84620/6480/84750/23127/55568",9

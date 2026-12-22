@@ -1,0 +1,40 @@
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.cram
+
+# Large intermediate analysis files
+*.h5
+*.h5ad
+*.loom
+*.tmp
+*.temp
+
+# Logs and temporary files
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Large intermediate R objects
+# Remove this rule if you intentionally want to upload selected RDS files
+*.rds
