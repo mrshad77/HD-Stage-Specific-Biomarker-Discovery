@@ -38,7 +38,7 @@ Four publicly available datasets were obtained from the NCBI Gene Expression Omn
 | iPSC | GSE97100 | Bulk RNA-seq | 8 HD, 4 controls |
 | Post-mortem | GSE64810 | Bulk RNA-seq | 29 HD, 49 controls |
 
-*Sample numbers are reported from the dissertation dataset summary.*
+
 
 Raw sequencing data and large intermediate expression files are not included in this repository. The original datasets can be accessed through their GEO accession numbers.
 
